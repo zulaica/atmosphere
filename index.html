@@ -7,11 +7,12 @@
   </head>
   <body>
     <main>
+      <div id="backdrop"></div>
       <canvas></canvas>
     </main>
 
     <aside>
-      <input type="button" id="menu-toggle" value="&#65308;" />
+      <input type="button" id="menu-toggle" value="&#x2699;&#xFE0F;" />
 
       <dl>
         <dt>Microphone</dt>
@@ -34,6 +35,19 @@
           />
           <span>Slow</span>
         </dd>
+        <dt>Blur Level</dt>
+        <dd>
+          <span>Off</span>
+          <input
+            type="range"
+            id="blur-level"
+            min="0"
+            max="10"
+            step="1"
+            list="blur-markers"
+          />
+          <span>High</span>
+        </dd>
       </dl>
 
       <datalist id="speed-markers">
@@ -41,6 +55,19 @@
         <option value="0.3"></option>
         <option value="0.6"></option>
         <option value="0.9"></option>
+      </datalist>
+      <datalist id="blur-markers">
+        <option value="0"></option>
+        <option value="1"></option>
+        <option value="2"></option>
+        <option value="3"></option>
+        <option value="4"></option>
+        <option value="5"></option>
+        <option value="6"></option>
+        <option value="7"></option>
+        <option value="8"></option>
+        <option value="9"></option>
+        <option value="10"></option>
       </datalist>
     </aside>
   </body>
