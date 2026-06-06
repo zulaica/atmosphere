@@ -1,0 +1,100 @@
+*::before,
+*::after,
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: calc(1rem + 0.125lvi);
+}
+
+html {
+  font-family:
+    system-ui, ui-sans-serif, "Helvetica Neue", "Helvetica",
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Noto Color Emoji", sans-serif;
+
+  body {
+    block-size: 100vb;
+    inline-size: 100vi;
+    margin: 0;
+    line-height: 2;
+    background-color: #111;
+
+    main {
+      display: flex;
+      position: absolute;
+      inset-block-start: 0;
+      inset-block-end: 0;
+      inset-inline-start: 0;
+      inset-inline-end: 0;
+
+      canvas {
+        block-size: 100vb;
+        inline-size: calc(100vi - 5ch);
+        margin-inline-start: auto;
+        margin-inline-end: 0;
+      }
+    }
+
+    aside {
+      position: absolute;
+      inline-size: 100vi;
+      inset-block-start: 0;
+      inset-block-end: 0;
+      inset-inline-start: calc(-100vi + 5ch);
+      z-index: 10;
+      backdrop-filter: blur(7.5px);
+      padding: 1ch;
+      border-inline-end: 1px solid #333a;
+      color: #ccca;
+      transition: inset-inline-start calc(1s / 4) cubic-bezier(0, 0.9, 0.95, 1);
+
+      #menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        block-size: 1.825rem;
+        inline-size: 1.825rem;
+        margin-inline-start: auto;
+        margin-inline-end: 0;
+        line-height: 1.5;
+        /* letter-spacing: -0.0625em; */
+        font-size: 1rem;
+        font-weight: 900;
+        background-color: #111;
+        border: 1px solid #333a;
+        border-radius: 0.25rem;
+        color: #ccca;
+      }
+
+      dl {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        margin-block: 2rem;
+        margin-inline: auto;
+        inline-size: 50ch;
+
+        dd {
+          display: flex;
+          align-items: center;
+          gap: 1ch;
+
+          input {
+            flex-grow: 1;
+          }
+
+          select {
+            appearance: none;
+            padding: 0.25ch 1ch;
+            font-size: 1rem;
+            background-color: #111;
+            border: 1px solid #333a;
+            border-radius: 0.25rem;
+            color: #ccca;
+          }
+        }
+      }
+    }
+  }
+}
